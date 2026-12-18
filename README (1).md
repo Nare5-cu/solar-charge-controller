@@ -4,7 +4,7 @@ An Arduino-based solar charge controller that replaces conventional batteries wi
 
 Built for a FISA embedded systems project: *"Replacing Batteries with a Substitute in a Solar System."*
 
-🔗 **[View the live Tinkercad simulation](https://www.tinkercad.com/things/goXEYWArAID-neat-blorr/editel?returnTo=%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=2npJNZRqr3qB1h7GkVzy_zWhc67_kTlhl7pomqg1kYk)**
+🔗 **[View the live Tinkercad simulation](https://www.tinkercad.com/things/kiAMNTxCL7p-standby/editel?returnTo=%2Fdashboard%2Fdesigns%2Fcircuits%3Fpage%3D3&sharecode=aR4awTq79vsh1JlQwV8k3YoX0CndfSIXclC1aICDGUA)**
 
 ---
 
